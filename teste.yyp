@@ -31,7 +31,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.2.212",
+    "IDEVersion":"2024.14.2.213",
   },
   "name":"teste",
   "resources":[
@@ -40,6 +40,8 @@
     {"id":{"name":"obj_player2","path":"objects/obj_player2/obj_player2.yy",},},
     {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
     {"id":{"name":"rm_partida","path":"rooms/rm_partida/rm_partida.yy",},},
+    {"id":{"name":"scr_inicia","path":"scripts/scr_inicia/scr_inicia.yy",},},
+    {"id":{"name":"snd_boing","path":"sounds/snd_boing/snd_boing.yy",},},
     {"id":{"name":"spr_aquete","path":"sprites/spr_aquete/spr_aquete.yy",},},
     {"id":{"name":"spr_bola","path":"sprites/spr_bola/spr_bola.yy",},},
     {"id":{"name":"spr_bolinha_olho","path":"sprites/spr_bolinha_olho/spr_bolinha_olho.yy",},},
